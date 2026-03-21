@@ -1,12 +1,12 @@
 // utils/config-negocio.js - VERSIÓN MULTI-TENANT CORREGIDA
-// CLIENTE: LAG Barberia
+// CLIENTE: Daylin Corona Home Studio
 
 console.log('🏢 config-negocio.js cargado');
 
 // ============================================
 // 🔥 CONFIGURACIÓN POR CLIENTE - ¡LO ÚNICO QUE CAMBIA!
 // ============================================
-const NEGOCIO_ID_POR_DEFECTO = '1dc5adc6-ed9e-4931-833f-4f71645c9ef3'; // ID de LAG Barberia
+const NEGOCIO_ID_POR_DEFECTO = 'a7294f5b-3856-47ab-abbf-93c935cec819'; // ID de Daylin Corona Home Studio
 
 // Hacer accesible globalmente
 window.NEGOCIO_ID_POR_DEFECTO = NEGOCIO_ID_POR_DEFECTO;
@@ -116,7 +116,7 @@ window.cargarConfiguracionNegocio = async function(forceRefresh = false) {
  */
 window.getNombreNegocio = async function() {
     const config = await window.cargarConfiguracionNegocio();
-    return config?.nombre || 'LAG Barberia';
+    return config?.nombre || 'Daylin Corona Home Studio';
 };
 
 /**
@@ -124,7 +124,7 @@ window.getNombreNegocio = async function() {
  */
 window.getTelefonoDuenno = async function() {
     const config = await window.cargarConfiguracionNegocio();
-    return config?.telefono || '53357234';
+    return config?.telefono || '52960044';
 };
 
 /**
@@ -132,7 +132,7 @@ window.getTelefonoDuenno = async function() {
  */
 window.getEmailNegocio = async function() {
     const config = await window.cargarConfiguracionNegocio();
-    return config?.email || 'luisarielcuenta2021@gmail.com';
+    return config?.email || 'daylincorona2@gmail.com';
 };
 
 /**
@@ -164,7 +164,7 @@ window.getHorarioAtencion = async function() {
  */
 window.getMensajeBienvenida = async function() {
     const config = await window.cargarConfiguracionNegocio();
-    return config?.mensaje_bienvenida || '¡Bienvenido a LAG Barberia!';
+    return config?.mensaje_bienvenida || '¡Bienvenida a Daylin Corona Home Studio!';
 };
 
 /**
@@ -180,7 +180,7 @@ window.getMensajeConfirmacion = async function() {
  */
 window.getNtfyTopic = async function() {
     const config = await window.cargarConfiguracionNegocio();
-    return config?.ntfy_topic || 'lag-barberia';
+    return config?.ntfy_topic || 'daylin-corona-home-studio';
 };
 
 /**
@@ -205,5 +205,5 @@ setTimeout(async () => {
     await window.cargarConfiguracionNegocio();
 }, 500);
 
-console.log('✅ config-negocio.js listo para LAG Barberia');
+console.log('✅ config-negocio.js listo para Daylin Corona Home Studio');
 console.log('🏷️  ID configurado:', NEGOCIO_ID_POR_DEFECTO);

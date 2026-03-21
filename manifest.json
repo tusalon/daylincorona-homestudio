@@ -1,20 +1,20 @@
 {
-  "name": "LAG Barberia",
-  "short_name": "LAG",
-  "description": "Barbería - Tu espacio de cuidado personal",
-  "start_url": "/lagbarberia/",
-  "scope": "/lagbarberia/",
+  "name": "Daylin Corona Home Studio",
+  "short_name": "Daylin Corona",
+  "description": "Belleza - Tu espacio de cuidado personal",
+  "start_url": "/daylincorona-homestudio/",
+  "scope": "/daylincorona-homestudio/",
   "display": "standalone",
-  "background_color": "#3b82f6",
-  "theme_color": "#3b82f6",
+  "background_color": "#ec4899",
+  "theme_color": "#ec4899",
   "icons": [
     {
-      "src": "/lagbarberia/icons/icon-192x192.png",
+      "src": "/daylincorona-homestudio/icons/icon-192x192.png",
       "sizes": "192x192",
       "type": "image/png"
     },
     {
-      "src": "/lagbarberia/icons/icon-512x512.png",
+      "src": "/daylincorona-homestudio/icons/icon-512x512.png",
       "sizes": "512x512",
       "type": "image/png"
     }
