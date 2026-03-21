@@ -1,0 +1,22 @@
+{
+  "name": "LAG Barberia",
+  "short_name": "LAG",
+  "description": "Barbería - Tu espacio de cuidado personal",
+  "start_url": "/lagbarberia/",
+  "scope": "/lagbarberia/",
+  "display": "standalone",
+  "background_color": "#3b82f6",
+  "theme_color": "#3b82f6",
+  "icons": [
+    {
+      "src": "/lagbarberia/icons/icon-192x192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "/lagbarberia/icons/icon-512x512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
